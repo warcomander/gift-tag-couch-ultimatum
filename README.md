@@ -4,6 +4,8 @@
 ![rank](https://make.fun/badge/u-mellow-orca-60-1687-the-strangest-gift-tag-under-3eeac103/warcomander/gift-tag-couch-ultimatum/rank.svg)
 ![reward](https://make.fun/badge/u-mellow-orca-60-1687-the-strangest-gift-tag-under-3eeac103/warcomander/gift-tag-couch-ultimatum/reward.svg)
 
+This entry was built for [the strangest gift tag bounty on make.fun](https://make.fun/bounty/u-mellow-orca-60-1687-the-strangest-gift-tag-under-3eeac103), where one couch finally negotiates.
+
 A one-line gift tag written by the couch, which has been keeping
 Uncle Rob's lost property — and one secret from 2016 — and is now
 offering him a choice of exactly one item back.
